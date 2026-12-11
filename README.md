@@ -3,7 +3,7 @@
 # File Organizer
 
 <p align="center">
-  <img src="banner.png" alt="File Organizer" width="100%">
+  <img src="assets/banner.png" alt="File Organizer" width="100%">
 </p>
 
 A fast & lightweight automated file organizer with extensive customization.
