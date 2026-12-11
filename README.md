@@ -1,13 +1,10 @@
 
-# Project Title
 
-A brief description of what this project does and who it's for
+# File Organizer
 
 <p align="center">
   <img src="banner.png" alt="File Organizer" width="100%">
 </p>
-
-# File Organizer
 
 A fast & lightweight automated file organizer with extensive customization.
 
