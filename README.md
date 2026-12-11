@@ -4,7 +4,7 @@
 A brief description of what this project does and who it's for
 
 <p align="center">
-  <img src="assets/banner.png" alt="File Organizer" width="100%">
+  <img src="banner.png" alt="File Organizer" width="100%">
 </p>
 
 # File Organizer
